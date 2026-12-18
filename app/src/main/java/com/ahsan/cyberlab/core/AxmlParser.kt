@@ -108,7 +108,7 @@ object AxmlParser {
                     len = ((len and 0x7FFF) shl 16) or high
                 }
                 val chars = CharArray(len)
-                for (i in 0 until len) chars[i] = buf.short.toChar()
+                for (i in 0 until len) chars[i] = buf.short.toInt().toChar()
                 String(chars)
             }
         } catch (e: Exception) {
